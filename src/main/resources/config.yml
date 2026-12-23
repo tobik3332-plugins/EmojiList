@@ -1,0 +1,43 @@
+# ========================================================
+#                    EmojiList Config
+# ========================================================
+# Permise pro tento plugin:
+# - emojilist.list   -> Oprávnění pro otevření knihy (/emojis)
+# - emojilist.reload -> Oprávnění pro reload pluginu (/emojis reload)
+#
+# Podpora barev a interakcí:
+# - Klasické legacy kódy (&a, &b, &c, &l, &r...)
+# - HEX barvy (&#ff5555 nebo <#ff5555>)
+# - MiniMessage (<red>, <bold>, <gradient:gold:yellow>, <hover:...>, <click:copy_to_clipboard:...>)
+#
+# Zkratky pro Nexo glyphy:
+# - Přímé znaky (např. ) fungují automaticky
+# - Volitelně můžeš použít {nexo:ID_GLYPHU} (pokud je Nexo načtené)
+# ========================================================
+
+book:
+  title: "&6EmojiList"
+  author: "&7Server"
+
+messages:
+  no-permission: "&cNa tento příkaz nemáš dostatečná oprávnění!"
+  reload-success: "&aKonfigurace pluginu EmojiList byla úspěšně načtena."
+  only-players: "&cTento příkaz může použít pouze hráč ve hře."
+
+# Nastavení stránek knihy (vyhodnocuje se přesně podle tvé struktury)
+book-gui:
+  page1:
+    - "<bold><gradient:gold:yellow>-- EMOJI LIST --</gradient></bold>"
+    - ""
+    - "&7Klikni na emoji pro zkopírování:"
+    - ""
+    - "<hover:show_text:'&7Klikni pro zkopírování'><click:copy_to_clipboard:':smile:'>&e:smile: &8-> &a😀</click></hover>"
+    - "<hover:show_text:'&7Klikni pro zkopírování'><click:copy_to_clipboard:':heart:'>&e:heart: &8-> &c❤</click></hover>"
+    - "<hover:show_text:'&7Klikni pro zkopírování'><click:copy_to_clipboard:':fire:'>&e:fire:  &8-> &6🔥</click></hover>"
+    - "<hover:show_text:'&7Klikni pro zkopírování'><click:copy_to_clipboard:''>:coin2: - </click></hover>"
+  page2:
+    - "<bold><blue>-- STRÁNKA 2 --</blue></bold>"
+    - ""
+    - "<hover:show_text:'&7Klikni pro zkopírování'><click:copy_to_clipboard:':star:'>&e:star:  &8-> &e⭐</click></hover>"
+    - "<hover:show_text:'&7Klikni pro zkopírování'><click:copy_to_clipboard:':check:'>&e:check: &8-> &2✔</click></hover>"
+    - "<hover:show_text:'&7Klikni pro zkopírování'><click:copy_to_clipboard:':cross:'>&e:cross: &8-> &4✖</click></hover>"
