@@ -1,0 +1,13 @@
+name: EmojiList
+version: '${project.version}'
+main: cz.emojilist.EmojiListPlugin
+api-version: '26.3'
+author: EmojiList
+description: Knížkové GUI se seznamem emoji, MiniMessage a podporou Nexo glyphů.
+
+dependencies:
+  server:
+    Nexo:
+      load: BEFORE
+      required: false
+      join-classpath: true
